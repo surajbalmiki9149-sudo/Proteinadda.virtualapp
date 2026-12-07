@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Protein Adda | Real Food • Real Nutrition • Real You</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brandGreen: '#16a34a',
+                        darkBg: '#0f172a',
+                        cardBg: '#1e293b'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-darkBg text-gray-100 font-sans antialiased">
+
+    <!-- Header / Navbar -->
+    <header class="sticky top-0 z-50 bg-darkBg/90 backdrop-blur-md border-b border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <div class="flex items-center space-x-3">
+                <div class="bg-brandGreen text-white font-black text-xl px-3 py-1.5 rounded-lg tracking-wider">PA</div>
+                <div>
+                    <h1 class="text-lg font-bold tracking-wider text-white">PROTEIN ADDA</h1>
+                    <p class="text-xs text-brandGreen font-medium">REAL FOOD • REAL NUTRITION • REAL YOU</p>
+                </div>
+            </div>
+            <nav class="hidden md:flex items-center space-x-8 text-sm font-semibold">
+                <a href="#menu" class="hover:text-brandGreen transition">Menu</a>
+                <a href="#combos" class="hover:text-brandGreen transition">Combos</a>
+                <a href="#about" class="hover:text-brandGreen transition">Founders</a>
+                <a href="#contact" class="hover:text-brandGreen transition">Location & Contact</a>
+            </nav>
+            <a href="https://wa.me/919395542902?text=Hi,%20I%20would%20like%20to%20place%20an%20order%20from%20Protein%20Adda!" target="_blank" class="bg-brandGreen hover:bg-green-700 text-white px-4 py-2 rounded-lg font-semibold text-sm transition flex items-center space-x-2">
+                <i class="fab fa-whatsapp text-lg"></i>
+                <span>Order on WhatsApp</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative bg-gradient-to-b from-cardBg to-darkBg py-20 px-4 text-center border-b border-gray-800">
+        <div class="max-w-3xl mx-auto space-y-6">
+            <span class="bg-brandGreen/20 text-brandGreen text-xs font-bold uppercase px-3 py-1 rounded-full border border-brandGreen/30">FSSAI Lic: 203261010005017</span>
+            <h2 class="text-4xl sm:text-6xl font-extrabold text-white tracking-tight">Fuel Your Fitness with <span class="text-brandGreen">Protein Adda</span></h2>
+            <p class="text-gray-400 text-base sm:text-lg max-w-xl mx-auto">Healthy meals, high-protein oats bowls, power shakes, and nutritious snacks crafted fresh in Guwahati.</p>
+            <div class="flex flex-wrap justify-center gap-4 pt-4">
+                <a href="#menu" class="bg-brandGreen hover:bg-green-700 text-white font-bold px-8 py-3 rounded-xl shadow-lg transition">Explore Menu</a>
+                <a href="https://share.google/JVvuKyTbYLaTfPHSs" target="_blank" class="bg-gray-800 hover:bg-gray-700 text-gray-200 font-bold px-8 py-3 rounded-xl border border-gray-700 transition flex items-center space-x-2">
+                    <i class="fas fa-map-marker-alt text-brandGreen"></i>
+                    <span>Find Us on Maps</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Menu Section -->
+    <section id="menu" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+        <div class="text-center mb-12">
+            <h3 class="text-3xl font-bold text-white">Our Nutritious Menu</h3>
+            <p class="text-gray-400 text-sm mt-2">Click "Order Now" on any item to instantly send your choice via WhatsApp.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            
+            <!-- Item 1 -->
+            <div class="bg-cardBg rounded-2xl overflow-hidden border border-gray-800 shadow-xl flex flex-col justify-between hover:border-brandGreen transition">
+                <div>
+                    <div class="h-48 bg-gray-900 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1517673132405-a56a12b189e9?auto=format&fit=crop&w=600&q=80" alt="High Protein Oats Boul" class="w-full h-full object-cover">
+                        <span class="absolute top-3 right-3 bg-brandGreen text-white text-xs font-bold px-2.5 py-1 rounded-md">₹99</span>
+                    </div>
+                    <div class="p-5">
+                        <h4 class="text-lg font-bold text-white">High Protein Oats Boul</h4>
+                        <p class="text-xs text-gray-400 mt-1">Loaded with wholesome oats, fruits, nuts, and high-protein blend.</p>
+                    </div>
+                </div>
+                <div class="p-5 pt-0">
+                    <button onclick="orderItem('High Protein Oats Boul', '99')" class="w-full bg-brandGreen/20 hover:bg-brandGreen text-brandGreen hover:text-white border border-brandGreen/50 font-semibold py-2.5 rounded-xl transition flex items-center justify-center space-x-2">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>Order Now (₹99)</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="bg-cardBg rounded-2xl overflow-hidden border border-gray-800 shadow-xl flex flex-col justify-between hover:border-brandGreen transition">
+                <div>
+                    <div class="h-48 bg-gray-900 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1584776296944-ab6fb57b0abd?auto=format&fit=crop&w=600&q=80" alt="Classic Oats Boul" class="w-full h-full object-cover">
+                        <span class="absolute top-3 right-3 bg-brandGreen text-white text-xs font-bold px-2.5 py-1 rounded-md">₹79</span>
+                    </div>
+                    <div class="p-5">
+                        <h4 class="text-lg font-bold text-white">Classic Oats Boul</h4>
+                        <p class="text-xs text-gray-400 mt-1">Traditional healthy oats bowl with fresh nuts and banana slices.</p>
+                    </div>
+                </div>
+                <div class="p-5 pt-0">
+                    <button onclick="orderItem('Classic Oats Boul', '79')" class="w-full bg-brandGreen/20 hover:bg-brandGreen text-brandGreen hover:text-white border border-brandGreen/50 font-semibold py-2.5 rounded-xl transition flex items-center justify-center space-x-2">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>Order Now (₹79)</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="bg-cardBg rounded-2xl overflow-hidden border border-gray-800 shadow-xl flex flex-col justify-between hover:border-brandGreen transition">
+                <div>
+                    <div class="h-48 bg-gray-900 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=600&q=80" alt="Muesli Boul" class="w-full h-full object-cover">
+                        <span class="absolute top-3 right-3 bg-brandGreen text-white text-xs font-bold px-2.5 py-1 rounded-md">₹79</span>
+                    </div>
+                    <div class="p-5">
+                        <h4 class="text-lg font-bold text-white">Muesli Boul</h4>
+                        <p class="text-xs text-gray-400 mt-1">Crunchy mixed muesli bowl packed with fiber and nutrients.</p>
+                    </div>
+                </div>
+                <div class="p-5 pt-0">
+                    <button onclick="orderItem('Muesli Boul', '79')" class="w-full bg-brandGreen/20 hover:bg-brandGreen text-brandGreen hover:text-white border border-brandGreen/50 font-semibold py-2.5 rounded-xl transition flex items-center justify-center space-x-2">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>Order Now (₹79)</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Item 4 -->
+            <div class="bg-cardBg rounded-2xl overflow-hidden border border-gray-800 shadow-xl flex flex-col justify-between hover:border-brandGreen transition">
+                <div>
+                    <div class="h-48 bg-gray-900 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=600&q=80" alt="Healthy Sandwich" class="w-full h-full object-cover">
+                        <span class="absolute top-3 right-3 bg-brandGreen text-white text-xs font-bold px-2.5 py-1 rounded-md">₹79</span>
+                    </div>
+                    <div class="p-5">
+                        <h4 class="text-lg font-bold text-white">Healthy Sandwich</h4>
+                        <p class="text-xs text-gray-400 mt-1">Toasted whole-grain sandwich loaded with healthy fillings.</p>
+                    </div>
+                </div>
+                <div class="p-5 pt-0">
+                    <button onclick="orderItem('Healthy Sandwich', '79')" class="w-full bg-brandGreen/20 hover:bg-brandGreen text-brandGreen hover:text-white border border-brandGreen/50 font-semibold py-2.5 rounded-xl transition flex items-center justify-center space-x-2">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>Order Now (₹79)</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Item 5 -->
+            <div class="bg-cardBg rounded-2xl overflow-hidden border border-gray-800 shadow-xl flex flex-col justify-between hover:border-brandGreen transition">
+                <div>
+                    <div class="h-48 bg-gray-900 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=600&q=80" alt="Sprouts Salad" class="w-full h-full object-cover">
+                        <span class="absolute top-3 right-3 bg-brandGreen text-white text-xs font-bold px-2.5 py-1 rounded-md">₹49</span>
+                    </div>
+                    <div class="p-5">
+                        <h4 class="text-lg font-bold text-white">Sprouts Salad</h4>
+                        <p class="text-xs text-gray-400 mt-1">Fresh protein-rich sprouts tossed with herbs and lime.</p>
+                    </div>
+                </div>
+                <div class="p-5 pt-0">
+                    <button onclick="orderItem('Sprouts Salad', '49')" class="w-full bg-brandGreen/20 hover:bg-brandGreen text-brandGreen hover:text-white border border-brandGreen/50 font-semibold py-2.5 rounded-xl transition flex items-center justify-center space-x-2">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>Order Now (₹49)</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Item 6 -->
+            <div class="bg-cardBg rounded-2xl overflow-hidden border border-gray-800 shadow-xl flex flex-col justify-between hover:border-brandGreen transition">
+                <div>
+                    <div class="h-48 bg-gray-900 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=600&q=80" alt="Coco Milk Shake" class="w-full h-full object-cover">
+                        <span class="absolute top-3 right-3 bg-brandGreen text-white text-xs font-bold px-2.5 py-1 rounded-md">₹59</span>
+                    </div>
+                    <div class="p-5">
+                        <h4 class="text-lg font-bold text-white">Coco Milk Shake</h4>
+                        <p class="text-xs text-gray-400 mt-1">Rich and creamy chocolate coconut milkshake.</p>
+                    </div>
+                </div>
+                <div class="p-5 pt-0">
+                    <button onclick="orderItem('Coco Milk Shake', '59')" class="w-full bg-brandGreen/20 hover:bg-brandGreen text-brandGreen hover:text-white border border-brandGreen/50 font-semibold py-2.5 rounded-xl transition flex items-center justify-center space-x-2">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>Order Now (₹59)</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Item 7 -->
+            <div class="bg-cardBg rounded-2xl overflow-hidden border border-gray-800 shadow-xl flex flex-col justify-between hover:border-brandGreen transition">
+                <div>
+                    <div class="h-48 bg-gray-900 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1556881286-fc6915169721?auto=format&fit=crop&w=600&q=80" alt="Sattu Shake (with Water)" class="w-full h-full object-cover">
+                        <span class="absolute top-3 right-3 bg-brandGreen text-white text-xs font-bold px-2.5 py-1 rounded-md">₹39</span>
+                    </div>
+                    <div class="p-5">
+                        <h4 class="text-lg font-bold text-white">Sattu Shake (with Water)</h4>
+                        <p class="text-xs text-gray-400 mt-1">Traditional cooling energy drink loaded with roasted gram sattu.</p>
+                    </div>
+                </div>
+                <div class="p-5 pt-0">
+                    <button onclick="orderItem('Sattu Shake (with Water)', '39')" class="w-full bg-brandGreen/20 hover:bg-brandGreen text-brandGreen hover:text-white border border-brandGreen/50 font-semibold py-2.5 rounded-xl transition flex items-center justify-center space-x-2">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>Order Now (₹39)</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Item 8 -->
+            <div class="bg-cardBg rounded-2xl overflow-hidden border border-gray-800 shadow-xl flex flex-col justify-between hover:border-brandGreen transition">
+                <div>
+                    <div class="h-48 bg-gray-900 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1579722794195-92bc58a01f78?auto=format&fit=crop&w=600&q=80" alt="Whey Protein Shake" class="w-full h-full object-cover">
+                        <span class="absolute top-3 right-3 bg-brandGreen text-white text-xs font-bold px-2.5 py-1 rounded-md">₹139</span>
+                    </div>
+                    <div class="p-5">
+                        <h4 class="text-lg font-bold text-white">Whey Protein Shake</h4>
+                        <p class="text-xs text-gray-400 mt-1">High-grade muscle-recovery whey protein shake.</p>
+                    </div>
+                </div>
+                <div class="p-5 pt-0">
+                    <button onclick="orderItem('Whey Protein Shake', '139')" class="w-full bg-brandGreen/20 hover:bg-brandGreen text-brandGreen hover:text-white border border-brandGreen/50 font-semibold py-2.5 rounded-xl transition flex items-center justify-center space-x-2">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>Order Now (₹139)</span>
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Combos Section -->
+    <section id="combos" class="bg-cardBg/50 py-16 border-t border-b border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <span class="bg-brandGreen text-white text-xs font-bold uppercase px-3 py-1 rounded-full">Save More</span>
+                <h3 class="text-3xl font-bold text-white mt-2">Special Combos</h3>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                
+                <!-- Combo 1 -->
+                <div class="bg-cardBg rounded-2xl p-6 border border-gray-800 shadow-xl flex flex-col justify-between">
+                    <div>
+                        <div class="h-40 bg-gray-900 rounded-xl overflow-hidden mb-4">
+                            <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=600&q=80" alt="Healthy Sandwich and Coco Milkshake" class="w-full h-full object-cover">
+                        </div>
+                        <h4 class="text-lg font-bold text-white">Healthy Sandwich & Coco Milkshake</h4>
+                        <p class="text-xs text-gray-400 mt-1">The ultimate meal combo for a tasty fitness boost.</p>
+                    </div>
+                    <div class="mt-6 flex items-center justify-between">
+                        <span class="text-xl font-bold text-brandGreen">₹129</span>
+                        <button onclick="orderItem('Combo: Healthy Sandwich and Coco Milkshake', '129')" class="bg-brandGreen hover:bg-green-700 text-white px-4 py-2 rounded-xl text-sm font-semibold transition flex items-center space-x-1.5">
+                            <i class="fab fa-whatsapp"></i>
+                            <span>Order</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Combo 2 -->
+                <div class="bg-cardBg rounded-2xl p-6 border border-gray-800 shadow-xl flex flex-col justify-between">
+                    <div>
+                        <div class="h-40 bg-gray-900 rounded-xl overflow-hidden mb-4">
+                            <img src="https://images.unsplash.com/photo-1517673132405-a56a12b189e9?auto=format&fit=crop&w=600&q=80" alt="High Protein Oats Bowl and Sattu Shake" class="w-full h-full object-cover">
+                        </div>
+                        <h4 class="text-lg font-bold text-white">High Protein Oats Bowl & Sattu Shake</h4>
+                        <p class="text-xs text-gray-400 mt-1">Power-packed combination for heavy energy requirements.</p>
+                    </div>
+                    <div class="mt-6 flex items-center justify-between">
+                        <span class="text-xl font-bold text-brandGreen">₹129</span>
+                        <button onclick="orderItem('Combo: High Protein Oats Bowl and Sattu Shake', '129')" class="bg-brandGreen hover:bg-green-700 text-white px-4 py-2 rounded-xl text-sm font-semibold transition flex items-center space-x-1.5">
+                            <i class="fab fa-whatsapp"></i>
+                            <span>Order</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Water Bottle -->
+                <div class="bg-cardBg rounded-2xl p-6 border border-gray-800 shadow-xl flex flex-col justify-between">
+                    <div>
+                        <div class="h-40 bg-gray-900 rounded-xl overflow-hidden mb-4">
+                            <img src="https://images.unsplash.com/photo-1548839140-29a749e1cf4d?auto=format&fit=crop&w=600&q=80" alt="Water Bottle" class="w-full h-full object-cover">
+                        </div>
+                        <h4 class="text-lg font-bold text-white">Water Bottle</h4>
+                        <p class="text-xs text-gray-400 mt-1">Stay hydrated throughout your day.</p>
+                    </div>
+                    <div class="mt-6 flex items-center justify-between">
+                        <span class="text-xl font-bold text-brandGreen">₹10</span>
+                        <button onclick="orderItem('Water Bottle', '10')" class="bg-brandGreen hover:bg-green-700 text-white px-4 py-2 rounded-xl text-sm font-semibold transition flex items-center space-x-1.5">
+           
